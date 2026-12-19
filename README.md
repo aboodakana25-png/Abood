@@ -19,6 +19,9 @@
 | ⚖️ [bmi-calculator](projects/bmi-calculator/) | مشروع صغير | حاسبة مؤشر كتلة الجسم | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/bmi-calculator/) |
 | 🔐 [password-generator](projects/password-generator/) | مشروع صغير | مولّد كلمات سر قوية | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/password-generator/) |
 | ⏱️ [stopwatch](projects/stopwatch/) | مشروع صغير | ساعة إيقاف مع تسجيل اللفات | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/stopwatch/) |
+| 💱 [currency-converter](projects/currency-converter/) | موقع | محول عملات بأسعار حقيقية | HTML · CSS · JavaScript · ExchangeRate API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/currency-converter/) |
+| 🧠 [quiz-app](projects/quiz-app/) | موقع | اختبار برمجة تفاعلي من 10 أسئلة | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/quiz-app/) |
+| 💰 [expense-tracker](projects/expense-tracker/) | موقع | متتبع مصاريف ينحفظ بالمتصفح | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/expense-tracker/) |
 
 صفحة عرض المشاريع كلها: [projects](projects/) · [▶️ جرّبها مباشرة](https://aboodakana25-png.github.io/Abood/projects/)
 
@@ -59,7 +62,10 @@ Abood/
     │   └── README.md
     ├── bmi-calculator/     # ⚖️ مؤشر كتلة الجسم
     ├── password-generator/ # 🔐 مولّد كلمات السر
-    └── stopwatch/          # ⏱️ ساعة الإيقاف
+    ├── stopwatch/          # ⏱️ ساعة الإيقاف
+    ├── currency-converter/ # 💱 محول العملات
+    ├── quiz-app/           # 🧠 اختبار البرمجة
+    └── expense-tracker/    # 💰 متتبع المصاريف
 ```
 
 ## ▶️ تشغيل أي مشروع

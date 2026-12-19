@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محول العملات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>محول العملات 💱</h1>
+  <p class="sub">حوّل بين العملات بأسعار حقيقية محدثة</p>
+  <label>المبلغ</label>
+  <input id="amount" type="number" value="100">
+  <div class="row">
+    <div><label>من</label><select id="from"></select></div>
+    <div><label>إلى</label><select id="to"></select></div>
+  </div>
+  <button class="main" id="swap">⇄ اعكس العملتين</button>
+  <div class="result" id="result">جاري جلب الأسعار...</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
