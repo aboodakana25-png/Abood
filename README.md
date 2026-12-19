@@ -20,8 +20,11 @@
 | 🔐 [password-generator](projects/password-generator/) | مشروع صغير | مولّد كلمات سر قوية | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/password-generator/) |
 | ⏱️ [stopwatch](projects/stopwatch/) | مشروع صغير | ساعة إيقاف مع تسجيل اللفات | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/stopwatch/) |
 | 💱 [currency-converter](projects/currency-converter/) | موقع | محول عملات بأسعار حقيقية | HTML · CSS · JavaScript · ExchangeRate API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/currency-converter/) |
-| 🧠 [quiz-app](projects/quiz-app/) | موقع | اختبار برمجة تفاعلي من 10 أسئلة | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/quiz-app/) |
+| 🧠 [quiz-app](projects/quiz-app/) | موقع | اختبار برمجة: بنك 50 سؤال، 15 عشوائي كل جولة | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/quiz-app/) |
 | 💰 [expense-tracker](projects/expense-tracker/) | موقع | متتبع مصاريف ينحفظ بالمتصفح | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/expense-tracker/) |
+| 🃏 [memory-game](projects/memory-game/) | لعبة | لعبة ذاكرة مطابقة البطاقات | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/memory-game/) |
+| ❌ [tic-tac-toe](projects/tic-tac-toe/) | لعبة | إكس أو ضد الكمبيوتر | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/tic-tac-toe/) |
+| 🎨 [drawing-app](projects/drawing-app/) | تطبيق | لوحة رسم باللمس والماوس | HTML Canvas · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/drawing-app/) |
 
 صفحة عرض المشاريع كلها: [projects](projects/) · [▶️ جرّبها مباشرة](https://aboodakana25-png.github.io/Abood/projects/)
 
@@ -65,7 +68,10 @@ Abood/
     ├── stopwatch/          # ⏱️ ساعة الإيقاف
     ├── currency-converter/ # 💱 محول العملات
     ├── quiz-app/           # 🧠 اختبار البرمجة
-    └── expense-tracker/    # 💰 متتبع المصاريف
+    ├── expense-tracker/    # 💰 متتبع المصاريف
+    ├── memory-game/        # 🃏 لعبة الذاكرة
+    ├── tic-tac-toe/        # ❌ إكس أو
+    └── drawing-app/        # 🎨 تطبيق الرسم
 ```
 
 ## ▶️ تشغيل أي مشروع

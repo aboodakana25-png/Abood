@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعبة الذاكرة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>لعبة الذاكرة 🃏</h1>
+  <p class="sub">لاقي كل زوجين متشابهين بأقل عدد محاولات</p>
+  <div class="stats"><span>المحاولات: <b id="moves">0</b></span><span>الأزواج: <b id="pairs">0</b> / 8</span></div>
+  <div class="board" id="board"></div>
+  <div class="result" id="result"></div>
+  <button class="main" onclick="location.reload()">العب من جديد</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

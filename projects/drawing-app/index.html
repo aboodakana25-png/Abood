@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تطبيق الرسم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>تطبيق الرسم 🎨</h1>
+  <p class="sub">ارسم بإصبعك أو الماوس، وغيّر اللون والحجم</p>
+  <canvas id="canvas" width="640" height="440"></canvas>
+  <div class="tools">
+    <input type="color" id="color" value="#7c3aed">
+    <input type="range" id="size" min="2" max="30" value="6">
+    <button id="eraser">ممحاة</button>
+    <button id="clear">امسح الكل</button>
+    <button id="save">نزّل الرسمة</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
