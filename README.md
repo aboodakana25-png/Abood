@@ -1,10 +1,10 @@
 <div align="center">
 
-# 💻 عبّود | Abood
+# عبد الرحمن أحمد | Abood
 
-### طالب برمجة ويب وتطبيقات وألعاب
+### طالب تكنولوجيا المعلومات التطبيقية — جامعة الأقصى · غزة · 21 سنة
 
-أبني مشاريع عربية كاملة من الصفر، وكل مشروع هنا شغال مباشرة من المتصفح.
+أنا عبد الرحمن «عبّود»، أبني مشاريع عربية كاملة من الصفر وأتعلم بالممارسة. هدفي أطوّر تطبيقات وألعاب عربية توصل للناس وتفيدهم، وأبني أول تطبيق أندرويد خاص فيّ. كل مشروع هنا شغال مباشرة من المتصفح.
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
