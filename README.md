@@ -25,7 +25,6 @@ Abood/
 ├── README.md               # هذا الملف
 ├── LICENSE                 # رخصة MIT
 ├── .gitignore
-├── .github/workflows/ci.yml  # فحص تلقائي للكود
 └── projects/
     ├── index.html          # صفحة عرض المشاريع
     ├── calculator-web/     # 🧮 آلة حاسبة ويب
