@@ -7,8 +7,11 @@
 - دعم لوحة المفاتيح
 - تصميم متجاوب يعمل على الجوال والكمبيوتر
 
+## جرّب مباشرة
+[افتح المشروع](https://aboodakana25-png.github.io/Abood/projects/calculator-web/)
+
 ## التشغيل
-افتح ملف `index.html` في المتصفح، أو فعّل GitHub Pages من إعدادات المستودع.
+[افتح المشروع مباشرة](https://aboodakana25-png.github.io/Abood/projects/calculator-web/) أو افتح ملف `index.html` في المتصفح.
 
 ## ما تعلمته من المشروع
 - التعامل مع أحداث الضغط ولوحة المفاتيح

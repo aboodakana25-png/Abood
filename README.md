@@ -9,13 +9,14 @@
 
 ## 🚀 مشاريعي
 
-| المشروع | النوع | الوصف | التقنيات |
-| --- | --- | --- | --- |
-| 🧮 [calculator-web](projects/calculator-web/) | ويب | آلة حاسبة عربية مع دعم لوحة المفاتيح | HTML · CSS Grid · JavaScript |
-| ✅ [todo-app](projects/todo-app/) | تطبيق | قائمة مهام يومية مع حفظ تلقائي وفلترة | HTML · CSS · JavaScript · localStorage |
-| 🐍 [snake-game](projects/snake-game/) | لعبة | لعبة الثعبان للكمبيوتر والجوال | HTML Canvas · JavaScript |
+| المشروع | النوع | الوصف | التقنيات | تجربة مباشرة |
+| --- | --- | --- | --- | --- |
+| 🧮 [calculator-web](projects/calculator-web/) | ويب | آلة حاسبة عربية مع دعم لوحة المفاتيح | HTML · CSS Grid · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/calculator-web/) |
+| ✅ [todo-app](projects/todo-app/) | تطبيق | قائمة مهام يومية مع حفظ تلقائي وفلترة | HTML · CSS · JavaScript · localStorage | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/todo-app/) |
+| 🐍 [snake-game](projects/snake-game/) | لعبة | لعبة الثعبان للكمبيوتر والجوال | HTML Canvas · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/snake-game/) |
+| 🌤️ [weather-app](projects/weather-app/) | تطبيق | طقس أي مدينة الآن من API حقيقي | HTML · CSS · JavaScript · Open-Meteo API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/weather-app/) |
 
-صفحة عرض المشاريع كلها: [projects](projects/)
+صفحة عرض المشاريع كلها: [projects](projects/) · [▶️ جرّبها مباشرة](https://aboodakana25-png.github.io/Abood/projects/)
 
 ## 🗂️ بنية المستودع
 
@@ -37,7 +38,12 @@ Abood/
     │   ├── style.css
     │   ├── script.js
     │   └── README.md
-    └── snake-game/         # 🐍 لعبة الثعبان
+    ├── snake-game/         # 🐍 لعبة الثعبان
+    │   ├── index.html
+    │   ├── style.css
+    │   ├── script.js
+    │   └── README.md
+    └── weather-app/        # 🌤️ تطبيق الطقس
         ├── index.html
         ├── style.css
         ├── script.js
@@ -47,7 +53,7 @@ Abood/
 ## ▶️ تشغيل أي مشروع
 
 1. افتح مجلد المشروع من الجدول فوق.
-2. افتح ملف `index.html` في المتصفح، أو فعّل **GitHub Pages** من إعدادات المستودع لتشغيل المشاريع مباشرة من رابط.
+2. أو جرّبها مباشرة من روابط «جرّب» في جدول المشاريع فوق.
 
 ## 🛠️ مهارات أتعلمها
 

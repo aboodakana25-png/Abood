@@ -7,8 +7,11 @@
 - نقاط وأفضل نتيجة محفوظة في المتصفح
 - الثعبان يكبر مع كل تفاحة
 
+## جرّب مباشرة
+[افتح المشروع](https://aboodakana25-png.github.io/Abood/projects/snake-game/)
+
 ## التشغيل
-افتح ملف `index.html` في المتصفح، أو فعّل GitHub Pages من إعدادات المستودع.
+[افتح المشروع مباشرة](https://aboodakana25-png.github.io/Abood/projects/snake-game/) أو افتح ملف `index.html` في المتصفح.
 
 ## ما تعلمته من المشروع
 - رسم الألعاب بـ Canvas

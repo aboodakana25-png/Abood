@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تطبيق الطقس</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>تطبيق الطقس 🌤️</h1>
+  <p class="sub">اكتب اسم أي مدينة وشوف طقسها الآن</p>
+  <form id="form">
+    <input id="city" placeholder="مثال: القدس، عمّان، القاهرة..." autocomplete="off">
+    <button>ابحث</button>
+  </form>
+  <div class="quick">
+    <button data-city="القدس">القدس</button>
+    <button data-city="عمّان">عمّان</button>
+    <button data-city="القاهرة">القاهرة</button>
+    <button data-city="دبي">دبي</button>
+  </div>
+  <div id="result" class="result">جرّب تبحث عن مدينة 👆</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -8,8 +8,11 @@
 - حفظ تلقائي في المتصفح (localStorage)
 - تصميم متجاوب للجوال والكمبيوتر
 
+## جرّب مباشرة
+[افتح المشروع](https://aboodakana25-png.github.io/Abood/projects/todo-app/)
+
 ## التشغيل
-افتح ملف `index.html` في المتصفح، أو فعّل GitHub Pages من إعدادات المستودع.
+[افتح المشروع مباشرة](https://aboodakana25-png.github.io/Abood/projects/todo-app/) أو افتح ملف `index.html` في المتصفح.
 
 ## ما تعلمته من المشروع
 - التعامل مع المصفوفات وعرضها في الصفحة
