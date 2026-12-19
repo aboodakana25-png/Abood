@@ -2,6 +2,11 @@
 
 طالب برمجة أتعلم تطوير الويب والتطبيقات والألعاب، وهذا المستودع يجمع مشاريعي العملية بـ **HTML** و **CSS** و **JavaScript**.
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 ## 🚀 مشاريعي
 
 | المشروع | النوع | الوصف | التقنيات |
@@ -18,16 +23,25 @@
 Abood/
 ├── index.html              # صفحة Abood Live الأصلية
 ├── README.md               # هذا الملف
+├── LICENSE                 # رخصة MIT
+├── .gitignore
+├── .github/workflows/ci.yml  # فحص تلقائي للكود
 └── projects/
     ├── index.html          # صفحة عرض المشاريع
     ├── calculator-web/     # 🧮 آلة حاسبة ويب
     │   ├── index.html
+    │   ├── style.css
+    │   ├── script.js
     │   └── README.md
     ├── todo-app/           # ✅ تطبيق قائمة المهام
     │   ├── index.html
+    │   ├── style.css
+    │   ├── script.js
     │   └── README.md
     └── snake-game/         # 🐍 لعبة الثعبان
         ├── index.html
+        ├── style.css
+        ├── script.js
         └── README.md
 ```
 
