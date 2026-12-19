@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولّد كلمات السر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>مولّد كلمات السر 🔐</h1>
+  <p class="sub">كلمات سر قوية وعشوائية بضغطة زر</p>
+  <input id="output" type="text" readonly placeholder="كلمة السر ستظهر هنا">
+  <label for="length">الطول: <span id="length-value">14</span> حرف</label>
+  <input id="length" type="range" min="6" max="32" value="14" style="width:100%">
+  <label><input type="checkbox" id="symbols" checked> رموز (!@#$)</label>
+  <label><input type="checkbox" id="numbers" checked> أرقام</label>
+  <button class="main" id="generate">ولّد كلمة سر</button>
+  <button class="main" id="copy" style="background:#334155">انسخ</button>
+  <div class="result" id="msg"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

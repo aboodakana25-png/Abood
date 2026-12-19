@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة عبّود</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="glass hero">
+    <div>
+      <div id="greeting" class="greeting">أهلًا عبّود 👋</div>
+      <div id="date" class="date"></div>
+    </div>
+    <div id="clock" class="clock">--:--:--</div>
+  </header>
+
+  <section class="grid">
+    <article class="glass card">
+      <h2>🌤️ طقس القدس</h2>
+      <div id="weather" class="big">جاري التحميل...</div>
+      <div id="weather-detail" class="muted"></div>
+    </article>
+
+    <article class="glass card">
+      <h2>🍅 مؤقّت التركيز</h2>
+      <div id="pomodoro" class="big">25:00</div>
+      <div class="row">
+        <button id="pomo-start">ابدأ</button>
+        <button id="pomo-reset" class="ghost">تصفير</button>
+      </div>
+    </article>
+
+    <article class="glass card">
+      <h2>💡 حكمة اليوم</h2>
+      <p id="quote" class="quote"></p>
+      <button id="quote-btn" class="ghost">حكمة ثانية</button>
+    </article>
+
+    <article class="glass card">
+      <h2>✅ مهام سريعة</h2>
+      <form id="todo-form" class="row">
+        <input id="todo-input" placeholder="مهمة جديدة..." autocomplete="off">
+        <button>+</button>
+      </form>
+      <ul id="todo-list"></ul>
+    </article>
+  </section>
+
+  <nav class="glass links">
+    <span>مشاريعي:</span>
+    <a href="../calculator-web/">🧮 آلة حاسبة</a>
+    <a href="../todo-app/">✅ المهام</a>
+    <a href="../snake-game/">🐍 الثعبان</a>
+    <a href="../weather-app/">🌤️ الطقس</a>
+    <a href="../bmi-calculator/">⚖️ مؤشر الكتلة</a>
+    <a href="../password-generator/">🔐 كلمات السر</a>
+    <a href="../stopwatch/">⏱️ ساعة الإيقاف</a>
+  </nav>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
