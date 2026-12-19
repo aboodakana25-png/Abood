@@ -1,7 +1,7 @@
 * { box-sizing: border-box; font-family:'Cairo',system-ui,sans-serif; }
 body {
   margin: 0; min-height: 100vh; color: #f8fafc; padding: 26px 14px;
-  background: linear-gradient(135deg, #0f172a, #312e81 45%, #0369a1);
+  background: linear-gradient(135deg, #07131f, #0b2b33 52%, #115e59);
   background-size: 200% 200%; animation: move 14s ease infinite alternate;
 }
 @keyframes move { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
@@ -28,7 +28,7 @@ body {
 .row { display: flex; gap: 8px; margin-top: 12px; }
 button {
   border: 0; border-radius: 12px; padding: 11px 20px; font-size: 16px;
-  background: #38bdf8; color: #082f49; font-weight: 700; cursor: pointer;
+  background: #2dd4bf; color: #042f2e; font-weight: 700; cursor: pointer;
 }
 button.ghost { background: rgba(255,255,255,.16); color: #f8fafc; }
 input {
@@ -53,3 +53,20 @@ li button { padding: 3px 9px; background: none; color: #fca5a5; font-size: 17px;
 }
 .links a:hover { background: rgba(255,255,255,.25); }
 </style>
+
+/* ===== هوية عبّود الموحدة: كحلي ليلي + فيروزي + كهرماني ===== */
+:root { --ink:#0b2b33; --teal:#0f766e; --mint:#2dd4bf; --amber:#f59e0b; --accent:#115e59; }
+::selection { background:var(--mint); color:#042f2e; }
+body { background:
+  radial-gradient(900px 500px at 85% -10%, rgba(45,212,191,.35), transparent 60%),
+  radial-gradient(700px 420px at 0% 110%, rgba(245,158,11,.22), transparent 55%),
+  linear-gradient(155deg,#07131f,#0b2b33 55%,var(--accent)) !important; }
+.app,.calc { border-top:5px solid var(--amber); border-radius:26px !important;
+  box-shadow:0 28px 70px rgba(0,0,0,.45) !important; }
+h1 { color:var(--ink); letter-spacing:-.3px; }
+button.main { background:linear-gradient(135deg,var(--teal),#14b8a6) !important;
+  box-shadow:0 10px 24px rgba(20,184,166,.35); }
+button { transition:transform .15s ease,opacity .15s ease,box-shadow .15s ease; }
+button:hover { transform:translateY(-1px); }
+input:focus,select:focus,textarea:focus { border-color:var(--teal) !important;
+  box-shadow:0 0 0 4px rgba(45,212,191,.25); outline:none; }

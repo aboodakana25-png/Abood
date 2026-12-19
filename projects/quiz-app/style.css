@@ -20,3 +20,20 @@ button.main:hover { opacity:.92; transform:translateY(-1px); }
 .opt:hover { border-color:#9333ea; background:#faf5ff; }
 .opt.right { border-color:#16a34a; background:#dcfce7; }
 .opt.wrong { border-color:#dc2626; background:#fee2e2; }
+
+/* ===== هوية عبّود الموحدة: كحلي ليلي + فيروزي + كهرماني ===== */
+:root { --ink:#0b2b33; --teal:#0f766e; --mint:#2dd4bf; --amber:#f59e0b; --accent:#7e22ce; }
+::selection { background:var(--mint); color:#042f2e; }
+body { background:
+  radial-gradient(900px 500px at 85% -10%, rgba(45,212,191,.35), transparent 60%),
+  radial-gradient(700px 420px at 0% 110%, rgba(245,158,11,.22), transparent 55%),
+  linear-gradient(155deg,#07131f,#0b2b33 55%,var(--accent)) !important; }
+.app,.calc { border-top:5px solid var(--amber); border-radius:26px !important;
+  box-shadow:0 28px 70px rgba(0,0,0,.45) !important; }
+h1 { color:var(--ink); letter-spacing:-.3px; }
+button.main { background:linear-gradient(135deg,var(--teal),#14b8a6) !important;
+  box-shadow:0 10px 24px rgba(20,184,166,.35); }
+button { transition:transform .15s ease,opacity .15s ease,box-shadow .15s ease; }
+button:hover { transform:translateY(-1px); }
+input:focus,select:focus,textarea:focus { border-color:var(--teal) !important;
+  box-shadow:0 0 0 4px rgba(45,212,191,.25); outline:none; }

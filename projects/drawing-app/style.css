@@ -11,3 +11,20 @@ canvas { width:100%; height:auto; border:2px solid #e2e8f0; border-radius:16px; 
 .tools { display:flex; gap:10px; align-items:center; justify-content:center; margin-top:16px; flex-wrap:wrap; }
 .tools button { border:0; border-radius:12px; padding:11px 18px; background:#f1f5f9; font-size:16px; font-weight:700; cursor:pointer; }
 .tools input[type=color] { width:52px; height:44px; border:0; background:none; cursor:pointer; }
+
+/* ===== هوية عبّود الموحدة: كحلي ليلي + فيروزي + كهرماني ===== */
+:root { --ink:#0b2b33; --teal:#0f766e; --mint:#2dd4bf; --amber:#f59e0b; --accent:#15803d; }
+::selection { background:var(--mint); color:#042f2e; }
+body { background:
+  radial-gradient(900px 500px at 85% -10%, rgba(45,212,191,.35), transparent 60%),
+  radial-gradient(700px 420px at 0% 110%, rgba(245,158,11,.22), transparent 55%),
+  linear-gradient(155deg,#07131f,#0b2b33 55%,var(--accent)) !important; }
+.app,.calc { border-top:5px solid var(--amber); border-radius:26px !important;
+  box-shadow:0 28px 70px rgba(0,0,0,.45) !important; }
+h1 { color:var(--ink); letter-spacing:-.3px; }
+button.main { background:linear-gradient(135deg,var(--teal),#14b8a6) !important;
+  box-shadow:0 10px 24px rgba(20,184,166,.35); }
+button { transition:transform .15s ease,opacity .15s ease,box-shadow .15s ease; }
+button:hover { transform:translateY(-1px); }
+input:focus,select:focus,textarea:focus { border-color:var(--teal) !important;
+  box-shadow:0 0 0 4px rgba(45,212,191,.25); outline:none; }
