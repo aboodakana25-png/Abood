@@ -70,3 +70,8 @@ button { transition:transform .15s ease,opacity .15s ease,box-shadow .15s ease; 
 button:hover { transform:translateY(-1px); }
 input:focus,select:focus,textarea:focus { border-color:var(--teal) !important;
   box-shadow:0 0 0 4px rgba(45,212,191,.25); outline:none; }
+
+.icon-badge{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:17px;color:#fff;
+background:linear-gradient(140deg,#0f766e,#14b8a6 55%,#f59e0b 135%);
+box-shadow:0 12px 26px rgba(20,184,166,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.icon-badge svg{width:30px;height:30px}
