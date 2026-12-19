@@ -1,95 +1,117 @@
-# عبّود | Abood 👋
+<div align="center">
 
-طالب برمجة أتعلم تطوير الويب والتطبيقات والألعاب، وهذا المستودع يجمع مشاريعي العملية بـ **HTML** و **CSS** و **JavaScript**.
+# 💻 عبّود | Abood
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+### طالب برمجة ويب وتطبيقات وألعاب
 
-## 🚀 مشاريعي
+أبني مشاريع عربية كاملة من الصفر، وكل مشروع هنا شغال مباشرة من المتصفح.
 
-| المشروع | النوع | الوصف | التقنيات | تجربة مباشرة |
-| --- | --- | --- | --- | --- |
-| ✨ [dashboard](projects/dashboard/) | مشروع فخم | لوحة شخصية: ساعة وطقس ومؤقّت تركيز ومهام وحِكم | HTML · CSS Glassmorphism · JavaScript · Open-Meteo API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/dashboard/) |
-| 🧮 [calculator-web](projects/calculator-web/) | ويب | آلة حاسبة عربية مع دعم لوحة المفاتيح | HTML · CSS Grid · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/calculator-web/) |
-| ✅ [todo-app](projects/todo-app/) | تطبيق | قائمة مهام يومية مع حفظ تلقائي وفلترة | HTML · CSS · JavaScript · localStorage | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/todo-app/) |
-| 🐍 [snake-game](projects/snake-game/) | لعبة | لعبة الثعبان للكمبيوتر والجوال | HTML Canvas · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/snake-game/) |
-| 🌤️ [weather-app](projects/weather-app/) | تطبيق | طقس أي مدينة الآن من API حقيقي | HTML · CSS · JavaScript · Open-Meteo API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/weather-app/) |
-| ⚖️ [bmi-calculator](projects/bmi-calculator/) | مشروع صغير | حاسبة مؤشر كتلة الجسم | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/bmi-calculator/) |
-| 🔐 [password-generator](projects/password-generator/) | مشروع صغير | مولّد كلمات سر قوية | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/password-generator/) |
-| ⏱️ [stopwatch](projects/stopwatch/) | مشروع صغير | ساعة إيقاف مع تسجيل اللفات | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/stopwatch/) |
-| 💱 [currency-converter](projects/currency-converter/) | موقع | محول عملات بأسعار حقيقية | HTML · CSS · JavaScript · ExchangeRate API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/currency-converter/) |
-| 🧠 [quiz-app](projects/quiz-app/) | موقع | اختبار برمجة: بنك 50 سؤال، 15 عشوائي كل جولة | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/quiz-app/) |
-| 💰 [expense-tracker](projects/expense-tracker/) | موقع | متتبع مصاريف ينحفظ بالمتصفح | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/expense-tracker/) |
-| 🃏 [memory-game](projects/memory-game/) | لعبة | لعبة ذاكرة مطابقة البطاقات | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/memory-game/) |
-| ❌ [tic-tac-toe](projects/tic-tac-toe/) | لعبة | إكس أو ضد الكمبيوتر | HTML · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/tic-tac-toe/) |
-| 🎨 [drawing-app](projects/drawing-app/) | تطبيق | لوحة رسم باللمس والماوس | HTML Canvas · CSS · JavaScript | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/drawing-app/) |
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://aboodakana25-png.github.io/Abood/projects/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-صفحة عرض المشاريع كلها: [projects](projects/) · [▶️ جرّبها مباشرة](https://aboodakana25-png.github.io/Abood/projects/)
+**[▶️ جرّب كل المشاريع مباشرة](https://aboodakana25-png.github.io/Abood/projects/)**
+
+</div>
+
+---
+
+## 📊 نظرة سريعة
+
+| | |
+| --- | --- |
+| **المشاريع** | 14 مشروعًا شغالًا مباشرة |
+| **التصنيفات** | 5 تطبيقات · 4 ألعاب · 5 أدوات |
+| **التقنيات** | HTML · CSS · JavaScript · Canvas · APIs حقيقية · localStorage |
+| **التصميم** | عربي RTL · خط Cairo · متجاوب مع الجوال والكمبيوتر |
+
+## ✨ المشروع الرئيسي
+
+| المشروع | الوصف | تجربة مباشرة |
+| --- | --- | --- |
+| ✨ [dashboard](projects/dashboard/) | لوحة شخصية فخمة بتصميم زجاجي: ساعة حية، طقس، مؤقّت تركيز بومودورو، مهام، وحِكم | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/dashboard/) |
+
+## 📱 التطبيقات
+
+| المشروع | الوصف | التقنيات | تجربة مباشرة |
+| --- | --- | --- | --- |
+| 🌤️ [weather-app](projects/weather-app/) | طقس أي مدينة الآن | Open-Meteo API | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/weather-app/) |
+| ✅ [todo-app](projects/todo-app/) | قائمة مهام بحفظ تلقائي وفلترة | localStorage | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/todo-app/) |
+| 💰 [expense-tracker](projects/expense-tracker/) | متتبع مصاريف يومية | localStorage | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/expense-tracker/) |
+| 🎨 [drawing-app](projects/drawing-app/) | لوحة رسم باللمس والماوس | Canvas | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/drawing-app/) |
+
+## 🎮 الألعاب
+
+| المشروع | الوصف | تجربة مباشرة |
+| --- | --- | --- |
+| 🐍 [snake-game](projects/snake-game/) | لعبة الثعبان للكمبيوتر والجوال | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/snake-game/) |
+| 🃏 [memory-game](projects/memory-game/) | لعبة ذاكرة مطابقة البطاقات | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/memory-game/) |
+| ❌ [tic-tac-toe](projects/tic-tac-toe/) | إكس أو ضد الكمبيوتر | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/tic-tac-toe/) |
+| 🧠 [quiz-app](projects/quiz-app/) | اختبار برمجة: بنك 50 سؤال، 15 عشوائي كل جولة | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/quiz-app/) |
+
+## 🛠️ الأدوات
+
+| المشروع | الوصف | تجربة مباشرة |
+| --- | --- | --- |
+| 🧮 [calculator-web](projects/calculator-web/) | آلة حاسبة ويب | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/calculator-web/) |
+| 💱 [currency-converter](projects/currency-converter/) | محول عملات بأسعار حقيقية | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/currency-converter/) |
+| 🔐 [password-generator](projects/password-generator/) | مولّد كلمات سر قوية | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/password-generator/) |
+| ⚖️ [bmi-calculator](projects/bmi-calculator/) | حاسبة مؤشر كتلة الجسم | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/bmi-calculator/) |
+| ⏱️ [stopwatch](projects/stopwatch/) | ساعة إيقاف مع تسجيل اللفات | [▶️ جرّب](https://aboodakana25-png.github.io/Abood/projects/stopwatch/) |
 
 ## 🗂️ بنية المستودع
 
 ```text
 Abood/
-├── index.html              # صفحة Abood Live الأصلية
-├── README.md               # هذا الملف
-├── LICENSE                 # رخصة MIT
-├── .gitignore
+├── README.md              # هاي الصفحة
+├── CHANGELOG.md           # سجل التحديثات
+├── CONTRIBUTING.md        # دليل المساهمة
+├── LICENSE                # رخصة MIT
 └── projects/
-    ├── index.html          # صفحة عرض المشاريع
-    ├── dashboard/          # ✨ لوحة عبّود الفخمة
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── script.js
-    │   └── README.md
-    ├── calculator-web/     # 🧮 آلة حاسبة ويب
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── script.js
-    │   └── README.md
-    ├── todo-app/           # ✅ تطبيق قائمة المهام
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── script.js
-    │   └── README.md
-    ├── snake-game/         # 🐍 لعبة الثعبان
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── script.js
-    │   └── README.md
-    ├── weather-app/        # 🌤️ تطبيق الطقس
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── script.js
-    │   └── README.md
-    ├── bmi-calculator/     # ⚖️ مؤشر كتلة الجسم
-    ├── password-generator/ # 🔐 مولّد كلمات السر
-    ├── stopwatch/          # ⏱️ ساعة الإيقاف
-    ├── currency-converter/ # 💱 محول العملات
-    ├── quiz-app/           # 🧠 اختبار البرمجة
-    ├── expense-tracker/    # 💰 متتبع المصاريف
-    ├── memory-game/        # 🃏 لعبة الذاكرة
-    ├── tic-tac-toe/        # ❌ إكس أو
-    └── drawing-app/        # 🎨 تطبيق الرسم
+    ├── index.html         # صفحة عرض المشاريع مع بحث وفلترة
+    ├── dashboard/
+    ├── weather-app/
+    ├── todo-app/
+    ├── expense-tracker/
+    ├── drawing-app/
+    ├── snake-game/
+    ├── memory-game/
+    ├── tic-tac-toe/
+    ├── quiz-app/
+    ├── calculator-web/
+    ├── currency-converter/
+    ├── password-generator/
+    ├── bmi-calculator/
+    └── stopwatch/
 ```
 
-## ▶️ تشغيل أي مشروع
+كل مشروع بنفس البنية الاحترافية: `index.html` للهيكل، `style.css` للتصميم، `script.js` للمنطق، و`README.md` بيشرح المشروع وشو تعلمت منه.
 
-1. افتح مجلد المشروع من الجدول فوق.
-2. أو جرّبها مباشرة من روابط «جرّب» في جدول المشاريع فوق.
+## 🚀 التشغيل محليًا
 
-## 🛠️ مهارات أتعلمها
+```bash
+git clone https://github.com/aboodakana25-png/Abood.git
+cd Abood/projects
+```
 
-- 🌐 تطوير الويب: HTML · CSS · JavaScript
-- 📱 تطوير التطبيقات
-- 🎮 برمجة الألعاب
-- ☕ Java وتطوير Android
-- 🐙 Git و GitHub
+وبعدها افتح `index.html` بالمتصفح، أو جرّبها مباشرة من روابط «جرّب» فوق.
 
-## 🎯 خطواتي الجاية
+## 🎯 مهاراتي وخارطة الطريق
 
-- [ ] إضافة مشاريع Java جديدة
-- [ ] بناء أول تطبيق Android ونشره كملف APK
-- [ ] تطوير لعبة أكبر من لعبة الثعبان
-- [ ] عمل موقع شخصي يعرض كل مشاريعي
+- ✅ HTML وCSS وJavaScript وبناء واجهات عربية RTL متجاوبة
+- ✅ التعامل مع APIs حقيقية (طقس، عملات) وحفظ البيانات بـ localStorage
+- ✅ ألعاب متصفح بـ Canvas ومنطق خصم بسيط
+- 🔄 أتعلم Java وتطوير تطبيقات أندرويد، وهدفي أبني أول APK
+- 🔜 مشاريع أكبر: تطبيق كامل بقاعدة بيانات ونشره
+
+## 📬 تواصل
+
+- GitHub: [@aboodakana25-png](https://github.com/aboodakana25-png)
+- المشاريع مباشرة: [aboodakana25-png.github.io/Abood/projects](https://aboodakana25-png.github.io/Abood/projects/)
+
+---
+
+<div align="center">صُنع بحماس وتعلّم مستمر 🚀</div>
